@@ -4,7 +4,7 @@ High-performance softmax implementation using AVX SIMD instructions for Go.
 
 ## Performance
 
-Performance benchmarks on Intel Xeon @ 2.60GHz (see [benchmarks.csv](benchmarks/benichmarks.csv) and [benchmarks.html](benchmarks/benchmarks.html) for detailed results):
+Performance benchmarks on Intel Xeon @ 2.60GHz (see [benchmarks.csv](https://github.com/ha1tch/go-simd-softmax/blob/main/benchmarks/benchmarks.csv) and [benchmarks.html](https://github.com/ha1tch/go-simd-softmax/blob/main/benchmarks/benchmarks.html) for detailed results):
 
 | Array Size | Standard | Partial SIMD | Full SIMD |
 |------------|----------|--------------|-----------|
