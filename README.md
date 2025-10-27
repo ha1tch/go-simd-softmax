@@ -135,17 +135,13 @@ go test -bench=BenchmarkSoftmax/Full/n=1024
 ```
 
 ## License
+Apache 2.0
+https://www.apache.org/licenses/LICENSE-2.0
 
-[Specify your license]
 
-## Contributing
+## Author
+Copyright 2025 haitch
+haitch <h@ual.fi>
+https://oldbytes.space/@haitchfive
 
-Contributions welcome. Please ensure:
-- All tests pass
-- Code is formatted with `gofmt`
-- Benchmarks show no performance regression
-- Documentation is updated
 
-## Acknowledgments
-
-Exponential implementation based on range reduction and polynomial approximation techniques.
