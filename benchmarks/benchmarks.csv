@@ -1,0 +1,13 @@
+Implementation,Array Size,ns/op,Speedup vs Standard,Memory (B/op),Allocations
+Standard,64,732.6,1.00x,0,0
+Partial SIMD,64,341.8,2.14x,0,0
+Full SIMD,64,191.6,3.82x,0,0
+Standard,256,2827,1.00x,0,0
+Partial SIMD,256,1412,2.00x,0,0
+Full SIMD,256,793.3,3.56x,0,0
+Standard,1024,11163,1.00x,0,0
+Partial SIMD,1024,5662,1.97x,0,0
+Full SIMD,1024,3204,3.48x,0,0
+Standard,4096,44482,1.00x,0,0
+Partial SIMD,4096,22468,1.98x,0,0
+Full SIMD,4096,12761,3.49x,0,0
